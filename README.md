@@ -52,8 +52,9 @@ The command will be:
 
 #### Steps
 1. Start FIN in noAuth mode: `bin\fin -noAuth`
-2. Run from terminal:
-	`npm start`
-3. Navigate with your browser to the address indicated in the console. (Typically `127.0.0.1:8081`)
-4. Make sure to add the needed parameters to the URL, like `projectName` which needs to be set since the pages can't retrieve it from the upper frame context. So for example: `127.0.0.1:8081/#projectName=demo`
+2. Three ways to access the web
+   Access it by clicking on the menu within fin,Applicable to internal integration within FIN
+   Local: `npm run start` - Access via `localhost:8081/#projectName={your project name}`,Suitable for local debugging 
+   Use pod: `http://localhost:8080/pod/{your pod name}/index.html#projectName={your project name}`,Applicable to projects with customized requirements for the user interface
+   Complete example:http://localhost:8080/pod/dkAppExt/index.html#projectName=test
 
